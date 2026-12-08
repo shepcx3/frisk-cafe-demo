@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Unsolicited demo concept: keep it out of search engines until the owner approves -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Frisk Café · Fresh food &amp; good coffee in downtown Gananoque</title>
+  <meta name="description" content="Frisk Café: a bright little café in downtown Gananoque, Ontario. Breakfast, lunch, smoothie bowls, fresh-baked cookies and locally roasted coffee, steps from the 1000 Islands cruise docks.">
+  <meta name="theme-color" content="#1F3A5F">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Frisk Café">
+  <meta property="og:title" content="Frisk Café · Fresh food, good coffee, right by the water">
+  <meta property="og:description" content="Breakfast and lunch in downtown Gananoque, steps from the 1000 Islands cruises.">
+  <meta property="og:url" content="https://shepcx3.github.io/frisk-cafe-demo/">
+  <!-- Replace with Frisk's own photo -->
+  <meta property="og:image" content="https://shepcx3.github.io/frisk-cafe-demo/images/hero-smoothie-bowl.jpg">
+  <meta property="og:image:alt" content="A colourful smoothie bowl topped with fresh fruit and granola">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="images/hero-smoothie-bowl.jpg">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Frisk Café",
+    "description": "A small, bright café in downtown Gananoque built around fresh food, coffee and community.",
+    "url": "https://shepcx3.github.io/frisk-cafe-demo/",
+    "image": "https://shepcx3.github.io/frisk-cafe-demo/images/hero-smoothie-bowl.jpg",
+    "servesCuisine": ["Café", "Breakfast", "Lunch", "Plant-forward"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "72 Stone St S",
+      "addressLocality": "Gananoque",
+      "addressRegion": "ON",
+      "postalCode": "K7G 1Z8",
+      "addressCountry": "CA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3291,
+      "longitude": -76.1622
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "16:00"
+      }
+    ],
+    "sameAs": ["https://www.facebook.com/p/Frisk-Café-61582398322171/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Frisk Café, back to top">
+        <span class="wordmark-text">Frisk</span><span class="wordmark-leaf" aria-hidden="true"></span>
+        <span class="wordmark-sub">café</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#lunch-deal">Lunch Deal</a></li>
+          <li><a href="#catering">Catering</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="#truck">The Truck</a></li>
+        </ul>
+        <!-- TODO: confirm phone number with owner (no public number yet; 555-01xx is a reserved placeholder) -->
+        <a class="btn btn-call" href="tel:+16135550123">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+          Call
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="badge-rating">
+            <span aria-hidden="true">★</span> 5.0 on Google · 60+ reviews
+          </p>
+          <h1 id="hero-title">Fresh food, good coffee, <span class="hl">right by the water.</span></h1>
+          <p class="hero-sub">Breakfast and lunch in downtown Gananoque, steps from the 1000&nbsp;Islands cruises.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">See the menu</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=72+Stone+St+S+Gananoque+ON+K7G+1Z8" target="_blank" rel="noopener">Get directions</a>
+          </div>
+          <p class="hero-meta">
+            <span>72 Stone St S</span>
+            <span aria-hidden="true">·</span>
+            <!-- TODO: confirm hours with owner -->
+            <span>Mon–Fri, 9&nbsp;am–4&nbsp;pm</span>
+          </p>
+        </div>
+        <div class="hero-art">
+          <div class="blob blob-citrus" aria-hidden="true"></div>
+          <div class="blob blob-leaf" aria-hidden="true"></div>
+          <!-- Replace with Frisk's own photo -->
+          <img class="hero-img" src="images/hero-smoothie-bowl.jpg" width="1200" height="1000"
+               alt="A colourful smoothie bowl topped with mango, raspberries, blueberries and granola"
+               fetchpriority="high">
+          <p class="hero-sticker" aria-hidden="true">baked<br>fresh<br>daily</p>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c120 24 240 36 360 30S600 30 720 30s240 30 360 34 240-6 360-24v40H0Z"/></svg>
+    </section>
+
+    <!-- ============ LUNCH DEAL ============ -->
+    <!-- TODO: confirm with owner — soup + half-sandwich $15 deal comes from a Google review -->
+    <section class="deal" id="lunch-deal" aria-labelledby="deal-title">
+      <div class="container deal-inner">
+        <p class="deal-price" aria-hidden="true"><span class="deal-dollar">$</span>15</p>
+        <div>
+          <p class="eyebrow">Lunch deal</p>
+          <h2 id="deal-title">Soup + half a sandwich, <span class="nowrap">$15.</span></h2>
+          <p>A bowl of today's soup and half a fresh sandwich. The easiest good lunch downtown.</p>
+        </div>
+        <a class="btn btn-dark" href="#menu-lunch">See lunch</a>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">The menu</p>
+          <h2 id="menu-title">Colourful, fresh, made to feel good.</h2>
+          <p class="lede">Plenty of lighter and plant-forward choices, and a cookie for the walk to the docks.</p>
+        </header>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu sections">
+          <button role="tab" id="tab-breakfast" aria-controls="menu-breakfast" aria-selected="true">Breakfast</button>
+          <button role="tab" id="tab-lunch" aria-controls="menu-lunch" aria-selected="false" tabindex="-1">Lunch</button>
+          <button role="tab" id="tab-bowls" aria-controls="menu-bowls" aria-selected="false" tabindex="-1">Smoothie Bowls</button>
+          <button role="tab" id="tab-cookies" aria-controls="menu-cookies" aria-selected="false" tabindex="-1">Cookies &amp; Treats</button>
+          <button role="tab" id="tab-coffee" aria-controls="menu-coffee" aria-selected="false" tabindex="-1">Coffee</button>
+        </div>
+
+        <!-- Breakfast -->
+        <div class="menu-panel" id="menu-breakfast" role="tabpanel" aria-labelledby="tab-breakfast" tabindex="0">
+          <!-- Replace with Frisk's own photo -->
+          <img src="images/yogurt-granola.jpg" width="800" height="600" loading="lazy" decoding="async"
+               alt="Glass jars of creamy yogurt topped with fresh strawberries">
+          <div class="menu-list">
+            <h3>Breakfast</h3>
+            <ul>
+              <li>
+                <span class="item-name">Breakfast sandwich</span>
+                <span class="item-desc">A warm start to the day.</span>
+                <!-- TODO: confirm with owner: breakfast sandwich ingredients / vegetarian option -->
+              </li>
+              <li>
+                <span class="item-name">Yogurt &amp; granola</span>
+                <span class="item-desc">Creamy yogurt with crunchy granola.</span>
+                <!-- TODO: confirm with owner: vegetarian badge -->
+                <span class="tag tag-veg">Vegetarian</span>
+              </li>
+            </ul>
+            <p class="menu-note">Prices coming soon. <!-- TODO: add prices from owner --></p>
+          </div>
+        </div>
+
+        <!-- Lunch -->
+        <div class="menu-panel" id="menu-lunch" role="tabpanel" aria-labelledby="tab-lunch" tabindex="0" hidden>
+          <!-- Replace with Frisk's own photo -->
+          <img src="images/sandwich.jpg" width="800" height="600" loading="lazy" decoding="async"
+               alt="A tall sandwich stacked with lettuce, tomato and cheese on whole-grain bread">
+          <div class="menu-list">
+            <h3>Lunch</h3>
+            <ul>
+              <li>
+                <span class="item-name">Soup of the day</span>
+                <span class="item-desc">Reviewers call the soups “genuinely excellent.” <strong>The soup changes daily</strong>, so ask what's on.</span>
+                <!-- TODO: confirm with owner: plant-forward badge for soups -->
+                <span class="tag tag-plant">Often plant-forward</span>
+              </li>
+              <li>
+                <span class="item-name">Sandwiches</span>
+                <span class="item-desc">Fresh-made, including a chicken sandwich.</span>
+                <!-- TODO: confirm with owner: sandwich lineup and vegetarian options -->
+              </li>
+              <li>
+                <span class="item-name">Salads</span>
+                <span class="item-desc">Bright, crunchy and colourful.</span>
+                <!-- TODO: confirm with owner: plant-forward badge -->
+                <span class="tag tag-plant">Plant-forward</span>
+              </li>
+              <li class="item-deal">
+                <span class="item-name">Soup + half sandwich</span>
+                <span class="item-desc">The lunch deal.</span>
+                <!-- TODO: confirm deal price with owner -->
+                <span class="item-price">$15</span>
+              </li>
+            </ul>
+            <p class="menu-note">Prices coming soon. <!-- TODO: add prices from owner --></p>
+          </div>
+        </div>
+
+        <!-- Smoothie bowls -->
+        <div class="menu-panel" id="menu-bowls" role="tabpanel" aria-labelledby="tab-bowls" tabindex="0" hidden>
+          <!-- Replace with Frisk's own photo -->
+          <img src="images/smoothie-bowl.jpg" width="800" height="600" loading="lazy" decoding="async"
+               alt="A smoothie bowl topped with berries, mango and granola on a wooden board">
+          <div class="menu-list">
+            <h3>Smoothie Bowls</h3>
+            <ul>
+              <li>
+                <span class="item-name">Smoothie bowls</span>
+                <span class="item-desc">Blended and topped with fresh fruit and granola.</span>
+                <!-- TODO: confirm with owner: flavours, plant-forward / vegan badge -->
+                <span class="tag tag-plant">Plant-forward</span>
+              </li>
+            </ul>
+            <p class="menu-note">Flavours and prices coming soon. <!-- TODO: add flavours and prices from owner --></p>
+          </div>
+        </div>
+
+        <!-- Cookies -->
+        <div class="menu-panel" id="menu-cookies" role="tabpanel" aria-labelledby="tab-cookies" tabindex="0" hidden>
+          <!-- Replace with Frisk's own photo -->
+          <img src="images/cookies-basket.jpg" width="800" height="600" loading="lazy" decoding="async"
+               alt="A basket of golden chocolate chip cookies">
+          <div class="menu-list">
+            <h3>Cookies &amp; Treats</h3>
+            <ul>
+              <li>
+                <span class="item-name">S'mores cookie</span>
+                <span class="item-desc">A local favourite.</span>
+                <!-- TODO: confirm with owner: vegetarian badge (marshmallows often contain gelatin, so no badge for now) -->
+              </li>
+              <li>
+                <span class="item-name">Lemon white chocolate cookie</span>
+                <span class="item-desc">Bright, buttery, sunny.</span>
+                <!-- TODO: confirm with owner: vegetarian badge -->
+                <span class="tag tag-veg">Vegetarian</span>
+              </li>
+              <li>
+                <span class="item-name">Today's bake</span>
+                <span class="item-desc">Cookies are fresh-baked daily.</span>
+              </li>
+            </ul>
+            <p class="menu-note">Prices coming soon. <!-- TODO: add prices from owner --></p>
+          </div>
+        </div>
+
+        <!-- Coffee -->
+        <div class="menu-panel" id="menu-coffee" role="tabpanel" aria-labelledby="tab-coffee" tabindex="0" hidden>
+          <!-- Replace with Frisk's own photo -->
+          <img src="images/iced-coffee.jpg" width="800" height="600" loading="lazy" decoding="async"
+               alt="An iced coffee with cream swirling through it">
+          <div class="menu-list">
+            <h3>Coffee</h3>
+            <ul>
+              <li>
+                <span class="item-name">Locally roasted coffee</span>
+                <span class="item-desc">Hot, fresh and roasted close to home.</span>
+                <!-- TODO: confirm with owner: name of the local roaster -->
+              </li>
+              <li>
+                <span class="item-name">Iced coffee</span>
+                <span class="item-desc">For warm days on the river.</span>
+              </li>
+            </ul>
+            <p class="menu-note">Prices coming soon. <!-- TODO: add prices from owner --></p>
+          </div>
+        </div>
+
+        <p class="menu-legend">
+          <span class="tag tag-plant">Plant-forward</span>
+          <span class="tag tag-veg">Vegetarian</span>
+          Badges are a guide. Please ask about ingredients and allergies.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ COOKIE SPOTLIGHT ============ -->
+    <section class="cookies" id="cookies" aria-labelledby="cookies-title">
+      <div class="container cookies-inner">
+        <div class="cookies-art">
+          <!-- Replace with Frisk's own photo -->
+          <img src="images/cookies.jpg" width="900" height="900" loading="lazy" decoding="async"
+               alt="Two gooey chocolate cookies on parchment paper">
+          <span class="cookie-chip chip-1" aria-hidden="true">🍪</span>
+          <span class="cookie-chip chip-2" aria-hidden="true">🍋</span>
+        </div>
+        <div class="cookies-copy">
+          <p class="eyebrow">Cookie spotlight</p>
+          <h2 id="cookies-title">Fair warning: one is never enough.</h2>
+          <p>Fresh-baked every day, and the reason a lot of people come back.</p>
+          <div class="cookie-cards">
+            <article class="cookie-card cookie-smores">
+              <h3>S'mores</h3>
+              <p>The campfire classic, minus the campfire.</p>
+            </article>
+            <article class="cookie-card cookie-lemon">
+              <h3>Lemon white chocolate</h3>
+              <p>Sunshine you can eat.</p>
+            </article>
+          </div>
+          <p class="small">Get there early. Good cookies don't last.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEFORE YOUR CRUISE ============ -->
+    <section class="cruise" id="cruise" aria-labelledby="cruise-title">
+      <!-- Replace with Frisk's own photo (ideally the Gananoque waterfront) -->
+      <img class="cruise-bg" src="images/waterfront.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="">
+      <div class="container cruise-inner">
+        <div class="cruise-card">
+          <p class="eyebrow">Before your cruise</p>
+          <h2 id="cruise-title">Fuel up, then head for the islands.</h2>
+          <p>Frisk is a short walk from the waterfront and the 1000&nbsp;Islands cruise docks. Travel guides recommend it as a stop before a kayaking trip or a sightseeing cruise.</p>
+          <ul class="cruise-list">
+            <li><span class="cruise-icon" aria-hidden="true">☕</span><div><strong>A coffee for the boat</strong><br>Locally roasted, hot or iced.</div></li>
+            <li><span class="cruise-icon" aria-hidden="true">🥪</span><div><strong>A picnic lunch</strong><br>Sandwiches, salads and cookies to go.</div></li>
+            <li><span class="cruise-icon" aria-hidden="true">🫐</span><div><strong>A smoothie bowl</strong><br>Light, bright fuel before a paddle.</div></li>
+          </ul>
+          <p class="small">Driving through? Reviewers call Frisk a great stop off the highway, and healthier than fast food.</p>
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=72+Stone+St+S+Gananoque+ON+K7G+1Z8" target="_blank" rel="noopener">Walk me there</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATERING ============ -->
+    <section class="section catering" id="catering" aria-labelledby="catering-title">
+      <div class="container catering-inner">
+        <div class="catering-copy">
+          <p class="eyebrow">Catering &amp; group orders</p>
+          <h2 id="catering-title">Feeding a crowd? We've got lunch.</h2>
+          <p>Fresh, colourful food for groups of all kinds.</p>
+          <ul class="check-list">
+            <li>Office lunches</li>
+            <li>Tour groups</li>
+            <li>Boat-day picnics</li>
+          </ul>
+          <!-- TODO: confirm with owner: catering minimums, notice needed, delivery area -->
+          <p class="small">Tell us a little about your order and we'll get back to you.</p>
+        </div>
+
+        <!-- DEMO ONLY: this form sends no data. Connect to a form service (e.g. Formspree) before launch. See README. -->
+        <form class="catering-form" id="catering-form" novalidate>
+          <div class="field">
+            <label for="cf-name">Name <span aria-hidden="true">*</span></label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required>
+            <p class="field-error" id="cf-name-err" hidden>Please add your name.</p>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email <span aria-hidden="true">*</span></label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required>
+            <p class="field-error" id="cf-email-err" hidden>Please add a valid email.</p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-phone">Phone</label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="cf-date">Date</label>
+              <input id="cf-date" name="date" type="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-count">Headcount</label>
+            <input id="cf-count" name="headcount" type="number" min="1" inputmode="numeric">
+          </div>
+          <div class="field">
+            <label for="cf-notes">Notes</label>
+            <textarea id="cf-notes" name="notes" rows="4" placeholder="Dietary needs, pickup time, the boat you're catching…"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Send request</button>
+          <p class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1" hidden></p>
+          <p class="form-fineprint">Demo form: nothing is sent.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ MEET KATY ============ -->
+    <section class="section katy" id="katy" aria-labelledby="katy-title">
+      <div class="container katy-inner">
+        <div class="katy-photo">
+          <!-- Replace with Frisk's own photo (Katy, or the café interior) -->
+          <img src="images/cafe-interior.jpg" width="900" height="700" loading="lazy" decoding="async"
+               alt="A bright café interior with plants and small tables (placeholder photo)">
+        </div>
+        <div class="katy-copy">
+          <p class="eyebrow">Meet the owner</p>
+          <h2 id="katy-title">Meet Katy.</h2>
+          <p>Frisk is owned by Katy Kench, a local Gananoque entrepreneur. Frisk is her small, bright, welcoming café, built around fresh food, coffee and community.</p>
+          <p>Katy also co-owns <a href="#truck">The Hungry Herbivore</a>, the plant-forward food truck on Main Street. Both businesses share the same focus: colourful, fresh food and plenty of plant-forward choices.</p>
+          <!-- TODO: confirm with owner: bio wording, add Katy's own photo and a quote in her words -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE HUNGRY HERBIVORE ============ -->
+    <section class="section truck" id="truck" aria-labelledby="truck-title">
+      <div class="container">
+        <article class="truck-card">
+          <div class="truck-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="64" height="64"><rect x="4" y="18" width="38" height="26" rx="5" fill="#5BAA6A"/><path d="M42 26h9l7 9v9H42z" fill="#F4A940"/><rect x="46" y="29" width="7" height="6" rx="1" fill="#fff"/><rect x="10" y="23" width="18" height="9" rx="2" fill="#fff"/><circle cx="16" cy="46" r="6" fill="#1F3A5F"/><circle cx="16" cy="46" r="2.5" fill="#fff"/><circle cx="48" cy="46" r="6" fill="#1F3A5F"/><circle cx="48" cy="46" r="2.5" fill="#fff"/><path d="M34 14c0-5 4-8 9-8-1 5-4 8-9 8Z" fill="#5BAA6A"/></svg>
+          </div>
+          <div class="truck-body">
+            <p class="eyebrow">Frisk's sister business</p>
+            <h2 id="truck-title">The Hungry Herbivore</h2>
+            <p>A plant-forward food truck on Main Street in Gananoque, co-owned by Katy. Colourful, fresh food, served from a window.</p>
+            <div class="truck-today">
+              <p class="truck-today-label"><span class="pulse" aria-hidden="true"></span> Where's the truck today?</p>
+              <!-- TODO: confirm with owner: truck location/schedule feed (could pull from a simple JSON file or a Google Sheet) -->
+              <p class="truck-today-value">Location updates coming soon. Check Facebook for today's spot.</p>
+            </div>
+            <a class="btn btn-leaf" href="https://www.facebook.com/thehungryherbivoregan/" target="_blank" rel="noopener">The Hungry Herbivore on Facebook</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">What people say</p>
+          <h2 id="reviews-title"><span aria-hidden="true">★★★★★</span> 5.0 from 62 Google reviews</h2>
+        </header>
+        <div class="review-grid">
+          <!-- TODO: confirm with owner: paste the exact Google review wording (soups described as "genuinely excellent") -->
+          <figure class="review">
+            <blockquote><p>“The soups are genuinely excellent.”</p></blockquote>
+            <figcaption>Google review · <span class="review-topic">the soup</span></figcaption>
+          </figure>
+          <!-- TODO: confirm with owner: paste a real Google review excerpt (under 15 words) about the cookies -->
+          <figure class="review review-placeholder">
+            <blockquote><p>Real Google review about the cookies goes here.</p></blockquote>
+            <figcaption>Google review · <span class="review-topic">the cookies</span> <span class="todo-pill">placeholder</span></figcaption>
+          </figure>
+          <!-- TODO: confirm with owner: paste a real Google review excerpt (under 15 words) about the friendly service -->
+          <figure class="review review-placeholder">
+            <blockquote><p>Real Google review about the friendly service goes here.</p></blockquote>
+            <figcaption>Google review · <span class="review-topic">the service</span> <span class="todo-pill">placeholder</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="container visit-inner">
+        <div class="visit-info">
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">Come say hi.</h2>
+          <address>
+            <strong>Frisk Café</strong><br>
+            72 Stone St S<br>
+            Gananoque, ON K7G 1Z8
+          </address>
+          <p class="small">Downtown, near the waterfront and the 1000&nbsp;Islands cruise docks.</p>
+
+          <p class="open-status" id="open-status" aria-live="polite"></p>
+
+          <!-- TODO: confirm hours with owner (Google: Mon–Fri 9–4; Yelp still shows 11–4) -->
+          <table class="hours" id="hours-table">
+            <caption class="visually-hidden">Opening hours</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>9:00 am – 4:00 pm</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>9:00 am – 4:00 pm</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>9:00 am – 4:00 pm</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>9:00 am – 4:00 pm</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>9:00 am – 4:00 pm</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>Closed</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=72+Stone+St+S+Gananoque+ON+K7G+1Z8" target="_blank" rel="noopener">Get directions</a>
+            <!-- TODO: confirm phone number with owner -->
+            <a class="btn btn-ghost" href="tel:+16135550123">Call (613) 555-0123</a>
+          </div>
+          <!-- TODO: confirm with owner: public email address -->
+          <p class="small">Email: <a href="mailto:hello@example.com">hello@example.com</a> <span class="todo-pill">placeholder</span></p>
+        </div>
+        <div class="visit-map">
+          <iframe title="Map showing Frisk Café at 72 Stone St S, Gananoque"
+                  src="https://www.google.com/maps?q=72+Stone+St+S+Gananoque+ON+K7G+1Z8&amp;output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="wordmark wordmark-footer"><span class="wordmark-text">Frisk</span><span class="wordmark-leaf" aria-hidden="true"></span><span class="wordmark-sub">café</span></p>
+        <p>Fresh food, good coffee and community in downtown Gananoque.</p>
+        <p><a class="footer-fb" href="https://www.facebook.com/p/Frisk-Café-61582398322171/" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg>
+          Frisk Café on Facebook</a></p>
+      </div>
+      <div>
+        <h2 class="footer-h">Hours</h2>
+        <!-- TODO: confirm hours with owner -->
+        <p>Monday–Friday: 9 am – 4 pm<br>Saturday &amp; Sunday: Closed</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Find us</h2>
+        <p>72 Stone St S<br>Gananoque, ON K7G 1Z8</p>
+      </div>
+    </div>
+    <div class="container">
+      <p class="credit">Demo concept designed by [YOUR NAME / BUSINESS NAME] · [YOUR EMAIL]. Not the official Frisk Café website.</p>
+      <p class="credit credit-photos">Placeholder photos from Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MOBILE ACTION BAR ============ -->
+  <nav class="action-bar" aria-label="Quick actions">
+    <!-- TODO: confirm phone number with owner -->
+    <a href="tel:+16135550123">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="#menu">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8.1 13.3 2 7.2a4 4 0 0 0 0 5.7l4.3 4.3Zm7-1.9c1.5.7 3.7.2 5.3-1.4 1.9-1.9 2.3-4.7.8-6.1-1.4-1.5-4.2-1.1-6.1.8-1.6 1.6-2.1 3.8-1.4 5.3L3.4 19.3 4.8 20.7 12 13.5l7.2 7.2 1.4-1.4L13.4 12Z"/></svg>
+      <span>Menu</span>
+    </a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=72+Stone+St+S+Gananoque+ON+K7G+1Z8" target="_blank" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M21.7 11.3 12.7 2.3a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4ZM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5Z"/></svg>
+      <span>Directions</span>
+    </a>
+  </nav>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
